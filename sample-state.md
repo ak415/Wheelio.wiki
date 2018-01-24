@@ -3,45 +3,45 @@
 ```js
 {
   entities: {
-    chirps: {
+    reviews: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
+        body: "My camry has been extremely reliable. Great MPG and low maintenance costs.",
         author_id: 11,
-        likes: 12,
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: false
+        upvotes: 12,
+        // current_user_upvotes allows us to know whether to post or delete a user's upvote!
+        current_user_upvotes: false
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        body: "The Q5 has been the best purchase I've made since I turned 52. One of the smoothest rides I've ever experienced",
         author_id: 25,
-        likes: 45,
-        current_user_likes: true
+        upvotes: 45,
+        current_user_upvotes: true
       },
       3: {
         id: 3,
-        body: "mayhaps I will sleep for the winter",
+        body: "I cannot believe I spent over $30k on this car. It's garbage. Stay away from Jaguars people. Highly unreliable",
         author_id: 25,
-        likes: 16,
-        current_user_likes: true
+        upvotes: 16,
+        current_user_upvotes: true
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+        username: "Bob_BMW", 
+        img_url: "http://maxpixel.freegreatpicture.com/static/photo/2x/Auto-Bmw-Vehicle-Transportation-Transport-Car-1745056.jpg"
       }
       23: {
         id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+        username: "Max_Maserato",
+        img_url: "http://maxpixel.freegreatpicture.com/static/photo/2x/Motor-Automobile-Maserati-Car-Motor-Vehicle-344254.jpg"
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "Tom_Toyota",
+        img_url: "http://maxpixel.freegreatpicture.com/static/photo/2x/Eco-friendly-Mirai-Toyota-Ecv-1614065.jpg"
       }
     }
   },
@@ -50,7 +50,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reviewForm: ["Review body cannot be blank"],
   },
   session: {
     // NOTE: This user is not stored in the users slice as well
@@ -58,8 +58,8 @@
     // For example: `currentUserId: 57`
     currentUser: {
       id: 57,
-      username: "blue_hawk",
-      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+      username: "Tom_Toyota",
+      img_url: "http://maxpixel.freegreatpicture.com/static/photo/2x/Eco-friendly-Mirai-Toyota-Ecv-1614065.jpg"
     }
   }
 }
