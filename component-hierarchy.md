@@ -43,10 +43,10 @@
   + Route: `/#/login` and `/#/signup`
   + State: `errors.login`
 
-## UsersSearch
-+ `UserSearchIndexContainer` + `UserSearchIndex`
+## ReviewSearch
++ `ReviewSearchIndexContainer` + `ReviewSearchIndex`
   + Route: `/#/`
   + State: `ui`
   + Components:
-    + `UserSearchIndexItem`
+    + `ReviewSearchIndexItem`
     + State: none (will be made with separate ajax)
