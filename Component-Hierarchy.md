@@ -1,9 +1,8 @@
 # General
-+ `Root`
-  + `App`
-    + `NavBar`
-    + `MainPage`
-    + `Footer`
+  + App
+    + NavBar
+    + MainPage
+    + Footer
 
 # NavBar
 + `NavBar`
