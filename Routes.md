@@ -1,12 +1,15 @@
 Wheelio's routes
 
-## Frontend Routes
+---
 
+## Frontend Routes
 + `/login`
 + `/signup`
-+ `/`- homepage
-+ `/cars`- car search result page
-+ `/cars/:carId`- car show page
++ `/feed` - newly reviewed cars feed, homepage
++ `/cars/:carId` - display a car's page
++ `/reviews/:reviewId/update` - update a review
+
+---
 
 ## API Endpoints
 
@@ -28,13 +31,3 @@ Wheelio's routes
 ### `upvotes`
 + `POST /api/upvotes` - upvote a review
 + `DELETE /api/upvotes` - downvote a review
-
----
-
-## Frontend Routes
-+ `/login`
-+ `/signup`
-+ `/feed` - newly reviewed cars feed, homepage
-+ `/users/:userId` - user profile
-+ `/cars/:carId` - display a car's page
-+ `/reviews/:reviewId/update` - update a review
