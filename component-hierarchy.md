@@ -15,27 +15,27 @@
 
 **Note:** All other components are rendered inside of `MainPage`
 
-## Reviews
-+ `ReviewIndexContainer` + `ReviewIndex`
+## Cars
++ `CarIndexContainer` + `CarIndex`
   + Route: `/#/dashboard`
-  + State: `reviews`, `users`
+  + State: `cars`, `users`
   + Components:
-      + `ReviewIndexItem`
-        + State: `reviews[:id]`, `users[:id]`, `ui`
+      + `CarIndexItem`
+        + State: `cars[:id]`, `users[:id]`, `ui`
 
-+ `ProfileIndexContainer` + `ReviewIndex`
++ `ProfileIndexContainer` + `CarIndex`
   + Route: `/#/users/:userId`
-  + State: `reviews`, `users`
+  + State: `cars`, `users`
   + Components:
-    + `ReviewIndexItem`
-      + State: `reviews[:id]`, `users[:id]`, `ui`
+    + `CarIndexItem`
+      + State: `cars[:id]`, `users[:id]`, `ui`
 
-+ `ReviewShowContainer` + `ReviewShow`
-  + Route: `/#/reviews/:reviewId`
-  + State: `reviews[:id]`, `users[:id]`, `ui`
++ `CarShowContainer` + `CarShow`
+  + Route: `/#/cars/:carId`
+  + State: `cars[:id]`, `users[:id]`, `ui`
 
 + `ReviewFormContainer` + `ReviewForm`
-  + Route: `/#/reviews/new`
+  + Route: `/#/cars/:carId`
   + State:`errors.reviewForm`
 
 ## Session
@@ -43,10 +43,10 @@
   + Route: `/#/login` and `/#/signup`
   + State: `errors.login`
 
-## ReviewSearch
-+ `ReviewSearchIndexContainer` + `ReviewSearchIndex`
+## CarSearch
++ `CarSearchIndexContainer` + `CarSearchIndex`
   + Route: `/#/`
   + State: `ui`
   + Components:
-    + `ReviewSearchIndexItem`
+    + `CarSearchIndexItem`
     + State: none (will be made with separate ajax)
