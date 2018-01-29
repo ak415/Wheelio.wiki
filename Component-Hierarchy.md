@@ -1,6 +1,4 @@
-# React Component Hierarchy
-
-## Functional Component Hierarchy
+## General
 + `Root`
   + `App`
     + `NavBar`
