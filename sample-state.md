@@ -12,6 +12,7 @@
         upvotes: 12,
         // current_user_upvotes allows us to know whether to post or delete a user's upvote!
         current_user_upvotes: false
+        user_rating: 9
       },
       2: {
         id: 2,
