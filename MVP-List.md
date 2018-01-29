@@ -25,6 +25,6 @@ Product: Wheelie is a cars ratings and reviews application that allows users to 
 ### 6. Upvotes (2 days)
 * Users can mark reviews as 'Helpful', the number of users who found the review helpful is displayed for each review
 
-### 7. A production README
+### 7. A production README (0.5 days)
 
 
