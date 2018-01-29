@@ -16,7 +16,7 @@
 ---
 
 ## Car Search
-![car-search](https://github.com/aazaiez/Wheelio/blob/master/wiki/car_search_page.jpeg)
+![car-search](https://github.com/aazaiez/Wheelio/blob/master/wiki/car_search_page2.jpeg)
 
 ---
 
