@@ -1,4 +1,4 @@
-# Product: 
+### Product: 
 Wheelie is a cars ratings and reviews application that allows users to publicly share text that can be viewed and upvoted by other users.
 
 ### 1. New account creation, login, and guest/demo login (2 days)
