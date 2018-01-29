@@ -21,6 +21,7 @@
         car_id: 14,
         upvotes: 45,
         current_user_upvotes: true
+        user_rating: 10
       },
       3: {
         id: 3,
@@ -29,22 +30,26 @@
         car_id: 19,
         upvotes: 16,
         current_user_upvotes: true
+        user_rating: 2
       }
     },
     users: {
       11: {
         id: 11,
-        username: "Bob_BMW", 
+        username: "Bob_BMW",
+        email: "Bob_BMW@gmail.com", 
         img_url: "http://maxpixel.freegreatpicture.com/static/photo/2x/Auto-Bmw-Vehicle-Transportation-Transport-Car-1745056.jpg"
       }
       23: {
         id: 23,
-        username: "Max_Maserato",
+        username: "Max_Maserati",
+        email: "Max_Maserati@gmail.com",
         img_url: "http://maxpixel.freegreatpicture.com/static/photo/2x/Motor-Automobile-Maserati-Car-Motor-Vehicle-344254.jpg"
       },
       25: {
         id: 25,
         username: "Tom_Toyota",
+        email: "Tommy_Toyota@gmail.com",
         img_url: "http://maxpixel.freegreatpicture.com/static/photo/2x/Eco-friendly-Mirai-Toyota-Ecv-1614065.jpg"
       }
     }
