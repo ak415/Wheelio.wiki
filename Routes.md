@@ -4,9 +4,9 @@ Wheelio's routes
 
 + `/login`
 + `/signup`
-+ `/` - Homepage
-+ `/cars` - Cars search result page
-+ `/cars/:carId` car show page
++ `/`- homepage
++ `/cars`- car search result page
++ `/cars/:carId`- car show page
 
 ## API Endpoints
 
