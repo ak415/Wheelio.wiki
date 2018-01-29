@@ -21,7 +21,7 @@ Wheelio's routes
 + `DELETE /api/session` - log out
 
 ### `cars`
-+ `GET /api/cars` - returns the user information for the Car Search feature (filtered by `data`/`params`)
++ `GET /api/cars` - returns the user information for the Car Search feature (filtered by data/params)
 + `GET /api/cars/:id` - returns car
 
 ### `reviews`
