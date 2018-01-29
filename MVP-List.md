@@ -18,7 +18,7 @@ Wheelio is a cars ratings and reviews application that allows users to publicly 
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 5. Reviews (2 days)
-* Users can create, edit, delete, and upvote reviews
+* Users can create, edit, and delete reviews
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
