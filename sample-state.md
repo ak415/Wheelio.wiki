@@ -59,7 +59,7 @@
        year: 2015,
        make: ‘Toyota’,
        model: ‘Corolla’,
-       description: ‘The Toyota Corolla is a line of subcompact and compact cars manufactured by Toyota. Introduced in 1966, the Corolla was the best-selling car worldwide by 1974 and has been one of the best-selling cars in the world since then.’,
+       description: "The Toyota Corolla is a line of subcompact and compact cars manufactured by Toyota. Introduced in 1966, the Corolla was the best-selling car worldwide by 1974 and has been one of the best-selling cars in the world since then.",
        mpg: ‘30’,
        0-60: '7.8s',
        price: ‘18,900’
