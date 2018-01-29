@@ -5,7 +5,7 @@
     + `MainPage`
     + `Footer`
 
-## NavBar
+# NavBar
 + `NavBar`
   + Components:
     + `SessionButtonsContainer` + `SessionButtons`
@@ -13,7 +13,7 @@
 
 **Note:** All other components are rendered inside of `MainPage`
 
-## Cars
+# Cars
 + `CarIndexContainer` + `CarIndex`
   + Route: `/#/dashboard`
   + State: `cars`, `users`
@@ -36,12 +36,12 @@
   + Route: `/#/cars/:carId`
   + State:`errors.reviewForm`
 
-## Session
+# Session
 + `SessionFormContainer` + `SessionForm`
   + Route: `/#/login` and `/#/signup`
   + State: `errors.login`
 
-## CarSearch
+# CarSearch
 + `CarSearchIndexContainer` + `CarSearchIndex`
   + Route: `/#/`
   + State: `ui`
