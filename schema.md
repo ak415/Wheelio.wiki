@@ -43,3 +43,16 @@
 
 + `user_id` references `users`  
 + `car_id` references `cars` 
+
+## `upvotes`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `user_id`         | integer   | not null                  |
+| `review_id`       | integer   | not null                  |
+| `img_url`         | string    | not null                  |             
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
++ `user_id` references `users`  
++ `review_id` references `reviews` 
+
