@@ -1,6 +1,4 @@
-# Routes
-
-## HTML
+## Frontend Routes
 
 + `GET /` `StaticPagesController#root`
 
