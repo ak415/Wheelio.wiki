@@ -16,8 +16,13 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `year`            | integer   | not null,                      |  
 | `make`            | string    | not null,                      |  
-| `model`           | string    | not null,                      |             
+| `model`           | string    | not null,                      |  
+| `description`     | string    | not null,                      |
+| `MPG`             | string    | not null,                      |
+| `0-60`            | string    | not null,                      | 
+| `price`           | string    | not null,                      |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       | 
 
