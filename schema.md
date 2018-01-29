@@ -20,11 +20,11 @@
 | `make`            | string    | not null,                      |  
 | `model`           | string    | not null,                      |  
 | `description`     | string    | not null,                      |
-| `mpg`             | string    | not null,                      |
-| `mpg-city`        | string    | not null,                      |
-| `mpg-highway`     | string    | not null,                      |
-| `0-60`            | string    | not null,                      | 
-| `price`           | string    | not null,                      |           
+| `mpg`             | float     | not null,                      |
+| `mpg-city`        | float     | not null,                      |
+| `mpg-highway`     | float     | not null,                      |
+| `0-60`            | float     | not null,                      | 
+| `price`           | float     | not null,                      |           
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       | 
 
