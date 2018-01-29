@@ -11,7 +11,7 @@
 ---
 
 ## Review Form
-![review-form](https://github.com/aazaiez/Wheelio/blob/master/wiki/review_submit_page.001.jpeg)
+![review-form](https://github.com/aazaiez/Wheelio/blob/master/wiki/review_submit_page.jpeg)
 
 ---
 
