@@ -16,13 +16,10 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
 | `make`            | string    | not null,                      |  
 | `model`           | string    | not null,                      |             
 | `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `user_id` references `users` 
+| `updated_at`      | datetime  | not null                       | 
 
   
 ## `reviews`
