@@ -3,6 +3,10 @@ Wheelio's routes
 ## Frontend Routes
 
 + `/login`
++ `/signup`
++ `/` - Homepage
++ `/cars` - Cars search result page
++ `/cars/:carId` car show page
 
 ## API Endpoints
 
