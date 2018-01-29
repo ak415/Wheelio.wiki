@@ -5,13 +5,13 @@
 
 ---
 
-## Dashboard / Profile
-![dashboard]()
+## Car Show
+![car-show]()
 
 ---
 
 ## Review Show
-![chirp-show]()
+![review-show]()
 
 ---
 
@@ -20,5 +20,5 @@
 
 ---
 
-## Review Search
-![review-search]()
+## Car Search
+![car-search]()
