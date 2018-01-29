@@ -20,7 +20,9 @@
 | `make`            | string    | not null,                      |  
 | `model`           | string    | not null,                      |  
 | `description`     | string    | not null,                      |
-| `MPG`             | string    | not null,                      |
+| `mpg`             | string    | not null,                      |
+| `mpg-city`        | string    | not null,                      |
+| `mpg-highway`     | string    | not null,                      |
 | `0-60`            | string    | not null,                      | 
 | `price`           | string    | not null,                      |           
 | `created_at`      | datetime  | not null                       |
