@@ -1,6 +1,6 @@
 Welcome to the Wheelio wiki!
 
-# Bluebird Design Documents
+# Wheelio Design Documents
 
 [Wheelio Live](URL_to_wiki)
 * [MVP list](mvp-list) 
