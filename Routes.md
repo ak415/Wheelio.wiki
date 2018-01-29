@@ -25,9 +25,8 @@ Wheelio's routes
 + `GET /api/cars/:id` - returns car
 
 ### `reviews`
++ `GET /api/carId/reviews` - returns appropriate reviews filtered by car_id
++ `GET /api/reviews/:id` - returns a review
++ `POST /api/reviews` - creates a review
 + `PATCH /api/reviews/:id` - update a review
 + `DELETE /api/reviews/:id` - remove a review
-
-### `upvotes`
-+ `POST /api/upvotes` - upvote a review
-+ `DELETE /api/upvotes` - downvote a review
