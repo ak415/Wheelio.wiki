@@ -29,9 +29,10 @@
 | `body`               | string    | not null                       |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `car_id`             | integer   | not null, indexed, foreign key |
+| `upvotes`            | integer   | not null                       |
+| `user_rating`        | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-| `upvotes`            | integer   | not null                       |
 
 + `user_id` references `users`  
 + `car_id` references `cars` 
