@@ -14,26 +14,24 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
+### `cars`
++ `GET /api/cars` - returns relevant cars (filtered by `data`/`params`)
++ `GET /api/cars/:id` - returns car
+
 ### `reviews`
-+ `GET /api/reviews` - returns relevant reviews (filtered by `data`/`params`)
-+ `GET /api/reviews/:id` - returns review
-+ `POST /api/reviews` - creates a review
-+ `PATCH /api/reviews/:id` - edit a review
++ `PATCH /api/reviews/:id` - update a review
 + `DELETE /api/reviews/:id` - remove a review
 
 ### `upvotes`
 + `POST /api/upvotes` - upvote a review
 + `DELETE /api/upvotes` - downvote a review
 
-Note: upvotes does not include a `GET` route because we will have these routes render the `api/reviews/show.json.jbuilder` view. See [Sample State](sample-state).
-
 ---
 
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/feed` - review feed, homepage
++ `/feed` - newly reviewed cars feed, homepage
 + `/users/:userId` - user profile
-+ `/reviews/new` - create a review
-+ `/reviews/:reviewId` - review show
-+ `/reviews/:reviewId/edit` - update a review
++ `/cars/:carId` - display a car's page
++ `/reviews/:reviewId/update` - update a review
