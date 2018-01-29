@@ -1,26 +1,30 @@
 Product: Wheelie is a cars ratings and reviews application that allows users to publicly share text that can be viewed and upvoted by other users.
 
-### 1. New account creation, login, and guest/demo login
-### 2. A production README
-### 3. Hosting on Heroku
+### 1. New account creation, login, and guest/demo login (2 days)
 
-### 4. Cars
+### 2. Hosting on Heroku (0.5 days)
+
+### 3. Cars
 * Users can view cars.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 5. Search Cars
+### 4. Search Cars
 * Users search for cars through text to see the vehicles
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Reviews
+### 5. Reviews
 * Users can create, edit, delete, and upvote reviews
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
+### 6. Upvotes (2 days)
+* Users can mark reviews as 'Helpful', the number of users who found the review helpful is displayed for each review
+
+### 7. A production README
 
 
