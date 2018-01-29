@@ -12,28 +12,17 @@
 
 **Note:** All other components are rendered inside of `MainPage`
 
-# Cars
-+ `CarIndexContainer` + `CarIndex`
-  + Route: `/#/dashboard`
-  + State: `cars`, `users`
+# Car Page
++ `ReviewIndexContainer` + `ReviewIndex`
+  + Route: `/#/car/:id`
   + Components:
-      + `CarIndexItem`
-        + State: `cars[:id]`, `users[:id]`, `ui`
+      + `ReviewIndexItem`
 
-+ `ProfileIndexContainer` + `CarIndex`
-  + Route: `/#/users/:userId`
-  + State: `cars`, `users`
-  + Components:
-    + `CarIndexItem`
-      + State: `cars[:id]`, `users[:id]`, `ui`
-
-+ `CarShowContainer` + `CarShow`
-  + Route: `/#/cars/:carId`
-  + State: `cars[:id]`, `users[:id]`, `ui`
++ `ReviewShowContainer` + `ReviewShow`
+  + Route: `/#/reviews/:id`
 
 + `ReviewFormContainer` + `ReviewForm`
-  + Route: `/#/cars/:carId`
-  + State:`errors.reviewForm`
+  + Route: `/#/reviews/:id/new`
 
 # Session
 + `SessionFormContainer` + `SessionForm`
@@ -42,8 +31,6 @@
 
 # CarSearch
 + `CarSearchIndexContainer` + `CarSearchIndex`
-  + Route: `/#/`
-  + State: `ui`
+  + Route: `/#/cars`
   + Components:
     + `CarSearchIndexItem`
-    + State: none (will be made with separate ajax)
