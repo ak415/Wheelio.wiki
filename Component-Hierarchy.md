@@ -8,9 +8,7 @@
 + `NavBar`
   + Components:
     + `SessionButtonsContainer` + `SessionButtons`
-      + State: `session`
-
-**Note:** All other components are rendered inside of `MainPage`
+    + `BusinessSearchIndexContainer` + `BusinessSearchIndex`
 
 # Car Page
 + `ReviewIndexContainer` + `ReviewIndex`
