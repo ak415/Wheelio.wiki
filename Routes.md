@@ -2,7 +2,7 @@ Wheelio's routes
 
 ## Frontend Routes
 
-+ `GET /` `StaticPagesController#root`
++ `/login`
 
 ## API Endpoints
 
