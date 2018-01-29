@@ -7,7 +7,7 @@
       1: {
         id: 1,
         body: "My camry has been extremely reliable. Great MPG and low maintenance costs.",
-        author_id: 11,
+        user_id: 11,
         car_id: 2,
         upvotes: 12,
         // current_user_upvotes allows us to know whether to post or delete a user's upvote!
@@ -16,7 +16,7 @@
       2: {
         id: 2,
         body: "The Q5 has been the best purchase I've made since I turned 52. One of the smoothest rides I've ever experienced",
-        author_id: 25,
+        user_id: 25,
         car_id: 14,
         upvotes: 45,
         current_user_upvotes: true
@@ -24,7 +24,7 @@
       3: {
         id: 3,
         body: "I cannot believe I spent over $30k on this car. It's garbage. Stay away from Jaguars people. Highly unreliable",
-        author_id: 25,
+        user_id: 25,
         car_id: 19,
         upvotes: 16,
         current_user_upvotes: true
