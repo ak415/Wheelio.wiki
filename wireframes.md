@@ -6,7 +6,7 @@
 ---
 
 ## Car Show
-![car-show](https://github.com/aazaiez/Wheelio/blob/master/wiki/car_show_page.001.jpeg)
+![car-show](https://github.com/aazaiez/Wheelio/blob/master/wiki/car_show_page.jpeg)
 
 ---
 
@@ -16,14 +16,14 @@
 ---
 
 ## Car Search
-![car-search](https://github.com/aazaiez/Wheelio/blob/master/wiki/car_search.001.jpeg)
+![car-search](https://github.com/aazaiez/Wheelio/blob/master/wiki/car_search_page.jpeg)
 
 ---
 
 ## User Profile
-![user-profile](https://github.com/aazaiez/Wheelio/blob/master/wiki/User_profile.001.jpeg)
+![user-profile](https://github.com/aazaiez/Wheelio/blob/master/wiki/user_profile_page.jpeg)
 
 ---
 
 ## Reviews Feed
-![reviews-feed](https://github.com/aazaiez/Wheelio/blob/master/wiki/Feed_Reviews.001.jpeg)
+![reviews-feed](https://github.com/aazaiez/Wheelio/blob/master/wiki/feed_reviews_page.jpeg)
