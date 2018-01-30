@@ -6,6 +6,7 @@ Wheelio's routes
 + `/login`
 + `/signup`
 + `/feed` - newly reviewed cars feed, homepage
++ `/users/:userId` - user profile
 + `/cars/:carId` - display a car's page
 + `/reviews/:reviewId/update` - update a review
 
