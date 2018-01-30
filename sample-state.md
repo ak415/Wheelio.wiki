@@ -11,7 +11,7 @@
         car_id: 2,
         upvotes: 12,
         // current_user_upvotes allows us to know whether to post or delete a user's upvote!
-        current_user_upvotes: false
+        upvotes: 5
         user_rating: 9
       },
       2: {
@@ -20,7 +20,7 @@
         user_id: 25,
         car_id: 14,
         upvotes: 45,
-        current_user_upvotes: true
+        upvotes: 10
         user_rating: 10
       },
       3: {
@@ -29,7 +29,7 @@
         user_id: 25,
         car_id: 19,
         upvotes: 16,
-        current_user_upvotes: true
+        upvotes: 15
         user_rating: 2
       }
     },
