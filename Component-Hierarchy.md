@@ -16,6 +16,12 @@
   + Components:
       + `CarIndexItem`
 
+# Users
++ `ProfileIndexContainer` + `ReviewIndex`
+  + Route: `/#/users/:userId`
+  + Components:
+    + `ReviewIndexItem`
+
 # Car Page
 + `ReviewIndexContainer` + `ReviewIndex`
   + Route: `/#/car/:id`
