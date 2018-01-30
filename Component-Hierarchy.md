@@ -10,6 +10,12 @@
     + `SessionButtonsContainer` + `SessionButtons`
     + `BusinessSearchIndexContainer` + `BusinessSearchIndex`
 
+# Cars
++ `CarIndexContainer` + `CarIndex`
+  + Route: `/#/feed`
+  + Components:
+      + `CarIndexItem`
+
 # Car Page
 + `ReviewIndexContainer` + `ReviewIndex`
   + Route: `/#/car/:id`
