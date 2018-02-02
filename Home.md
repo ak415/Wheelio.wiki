@@ -2,7 +2,7 @@ Welcome to the Wheelio wiki!
 
 # Wheelio Design Documents
 
-[Wheelio Live](URL_to_wiki)
+[Wheelio Live](https://wheelio.herokuapp.com/#/)
 * [MVP list](mvp-list) 
 * [Schema](schema)
 * [Routes](routes)
